@@ -1,0 +1,5 @@
+name: dpm_solver_pp_2m
+class: DPMSolverMultistepScheduler
+kwargs:
+  solver_order: 2
+  algorithm_type: dpmsolver++

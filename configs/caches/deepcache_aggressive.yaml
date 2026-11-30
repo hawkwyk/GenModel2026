@@ -1,0 +1,5 @@
+name: deepcache_aggressive
+method: deepcache
+cache_interval: 5
+cache_branch_id: 0
+skip_mode: uniform

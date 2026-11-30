@@ -1,0 +1,20 @@
+name: e2_deepcache_sweep
+model: configs/models/sd15.yaml
+prompts: data/prompts/dev.jsonl
+defaults:
+  scheduler: dpm_solver_pp_2m
+  steps: 20
+  cache: deepcache_moderate
+generation:
+  warmups: 3
+  repetitions: 1
+  resume: true
+matrix:
+  - {cache_interval: 2, cache_branch_id: 0}
+  - {cache_interval: 2, cache_branch_id: 1}
+  - {cache_interval: 3, cache_branch_id: 0}
+  - {cache_interval: 3, cache_branch_id: 1}
+  - {cache_interval: 5, cache_branch_id: 0}
+  - {cache_interval: 5, cache_branch_id: 1}
+  - {cache_interval: 10, cache_branch_id: 0}
+  - {cache_interval: 10, cache_branch_id: 1}

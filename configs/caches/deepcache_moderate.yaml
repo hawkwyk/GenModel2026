@@ -1,0 +1,5 @@
+name: deepcache_moderate
+method: deepcache
+cache_interval: 3
+cache_branch_id: 0
+skip_mode: uniform

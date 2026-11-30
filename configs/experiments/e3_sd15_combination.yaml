@@ -1,0 +1,35 @@
+name: e3_sd15_combination
+model: configs/models/sd15.yaml
+prompts: data/prompts/coco5k.jsonl
+generation:
+  warmups: 3
+  repetitions: 1
+  resume: true
+matrix:
+  - {scheduler: ddim, steps: 10, cache: none}
+  - {scheduler: ddim, steps: 10, cache: deepcache_moderate}
+  - {scheduler: ddim, steps: 10, cache: deepcache_aggressive}
+  - {scheduler: ddim, steps: 20, cache: none}
+  - {scheduler: ddim, steps: 20, cache: deepcache_moderate}
+  - {scheduler: ddim, steps: 20, cache: deepcache_aggressive}
+  - {scheduler: ddim, steps: 50, cache: none}
+  - {scheduler: ddim, steps: 50, cache: deepcache_moderate}
+  - {scheduler: ddim, steps: 50, cache: deepcache_aggressive}
+  - {scheduler: dpm_solver_pp_2m, steps: 10, cache: none}
+  - {scheduler: dpm_solver_pp_2m, steps: 10, cache: deepcache_moderate}
+  - {scheduler: dpm_solver_pp_2m, steps: 10, cache: deepcache_aggressive}
+  - {scheduler: dpm_solver_pp_2m, steps: 20, cache: none}
+  - {scheduler: dpm_solver_pp_2m, steps: 20, cache: deepcache_moderate}
+  - {scheduler: dpm_solver_pp_2m, steps: 20, cache: deepcache_aggressive}
+  - {scheduler: dpm_solver_pp_2m, steps: 50, cache: none}
+  - {scheduler: dpm_solver_pp_2m, steps: 50, cache: deepcache_moderate}
+  - {scheduler: dpm_solver_pp_2m, steps: 50, cache: deepcache_aggressive}
+  - {scheduler: unipc, steps: 10, cache: none}
+  - {scheduler: unipc, steps: 10, cache: deepcache_moderate}
+  - {scheduler: unipc, steps: 10, cache: deepcache_aggressive}
+  - {scheduler: unipc, steps: 20, cache: none}
+  - {scheduler: unipc, steps: 20, cache: deepcache_moderate}
+  - {scheduler: unipc, steps: 20, cache: deepcache_aggressive}
+  - {scheduler: unipc, steps: 50, cache: none}
+  - {scheduler: unipc, steps: 50, cache: deepcache_moderate}
+  - {scheduler: unipc, steps: 50, cache: deepcache_aggressive}

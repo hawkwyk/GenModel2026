@@ -1,0 +1,15 @@
+name: e5_deepcache_ablation
+model: configs/models/sd15.yaml
+prompts: data/prompts/dev.jsonl
+defaults:
+  scheduler: dpm_solver_pp_2m
+  steps: 20
+generation:
+  warmups: 3
+  repetitions: 1
+  resume: true
+matrix:
+  - {cache: none}
+  - {cache: deepcache_moderate, cache_start_step: 0, cache_end_step: 10}
+  - {cache: deepcache_moderate, cache_start_step: 5, cache_end_step: 15}
+  - {cache: deepcache_moderate, cache_start_step: 10, cache_end_step: 20}

@@ -1,0 +1,4 @@
+name: unipc
+class: UniPCMultistepScheduler
+kwargs:
+  solver_order: 2

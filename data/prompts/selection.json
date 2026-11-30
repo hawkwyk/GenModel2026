@@ -1,0 +1,11 @@
+{
+  "source": "COCO 2017 captions_val2017",
+  "selection": "sort by image_id; choose the caption with the smallest annotation id per image",
+  "eval_seed": 0,
+  "dev_seeds": [
+    0,
+    1
+  ],
+  "num_eval": 5000,
+  "num_dev": 200
+}

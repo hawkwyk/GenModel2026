@@ -1,0 +1,12 @@
+model_id: stable-diffusion-v1-5/stable-diffusion-v1-5
+revision: main
+device: cuda
+dtype: float16
+height: 512
+width: 512
+guidance_scale: 7.5
+negative_prompt: ""
+eta: 0.0
+attention_slicing: false
+xformers: false
+local_files_only: false

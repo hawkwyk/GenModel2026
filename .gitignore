@@ -3,7 +3,11 @@
 .venv/
 venv/
 __pycache__/
+*.py[cod]
 .data/
 .assets/
 demo.ipynb
 main.py
+outputs/
+data/val2017/
+data/annotations/
