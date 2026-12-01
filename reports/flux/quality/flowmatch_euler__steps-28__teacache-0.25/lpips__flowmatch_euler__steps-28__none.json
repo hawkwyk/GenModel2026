@@ -1,0 +1,13 @@
+{
+  "config_id": "flowmatch_euler__steps-28__teacache-0.25",
+  "reference_config_id": "flowmatch_euler__steps-28__none",
+  "network": "alex",
+  "count": 20,
+  "lpips_mean": 0.2070345601066947,
+  "lpips_std": 0.0974783690003024,
+  "psnr_mean": 21.82669409000975,
+  "psnr_std": 3.583979462477626,
+  "ssim_mean": 0.829023411472965,
+  "ssim_std": 0.08918703810730523,
+  "reference": "Same model, scheduler, steps, prompt and seed without cache"
+}

@@ -1,0 +1,58 @@
+{
+  "source_config": {
+    "model": "models/flux-dev",
+    "model_path": "/.autodl-model/data/black-forest-labs/FLUX.1-dev",
+    "runner_sha256": "01fba92353886795b4278e3514e8fd6eabc40f37a6946fb3bd867a90d62a53ee",
+    "tea_source_sha256": "ddf6a8d2a3e1fb7bfbe07772998a7b1bef6bc6462724cc5375764cd61d37d1e9",
+    "gpu": "NVIDIA RTX 6000D",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "diffusers": "0.32.2",
+    "dtype": "bfloat16",
+    "steps": 28,
+    "size": 1024,
+    "guidance": 3.5,
+    "warmups": 3,
+    "modes": {
+      "baseline": null,
+      "teacache-replay-0": 0.4,
+      "teacache-replay-1": 0.4,
+      "teacache-replay-2": 0.4
+    },
+    "samples": [
+      {
+        "id": "color-01",
+        "prompt": "A red bicycle beside a blue door on a white stucco wall, a street photograph.",
+        "seed": 42
+      },
+      {
+        "id": "rel-02",
+        "prompt": "A tennis ball underneath an upturned glass bowl on a kitchen table.",
+        "seed": 42
+      },
+      {
+        "id": "detail-04",
+        "prompt": "A rain-soaked cobblestone alley at dusk with warm lantern reflections and intricate stone textures.",
+        "seed": 42
+      }
+    ],
+    "replay_source": "teacache-0.4",
+    "replay_warmups": 2
+  },
+  "config_ids": {
+    "baseline": "flowmatch_euler__steps-28__none",
+    "teacache-replay-0": "flowmatch_euler__steps-28__teacache-replay-0",
+    "teacache-replay-1": "flowmatch_euler__steps-28__teacache-replay-1",
+    "teacache-replay-2": "flowmatch_euler__steps-28__teacache-replay-2"
+  },
+  "baseline_config_id": "flowmatch_euler__steps-28__none",
+  "full_unet_calls_meaning": "For this FLUX run, counts full Transformer computations, not U-Net calls.",
+  "phase_times": "Only end-to-end latency was recorded in the source run.",
+  "archive": "replay-20261201-183039.tar",
+  "archive_sha256": "10a98f596c4abe7edcad03b6ef040dcfb4306070c5a1a78a2c6d398b0e58b09b",
+  "original_archive_sha256": "c3126c239bbd875ae983bc2990f22d76d6eb6c9d9e38b811a77b9a4a990d68b2",
+  "launch_archive_sha256": "37aa7d49993b10389329c69f1256ca5e27a5874fc5e15ba2d29d7ddcf7a875f6",
+  "evaluator_commit": "74a155e076650eddfa603977c86f7e47cbf58144",
+  "clip_revision": "3d74acf",
+  "baseline_origin": "Matched no-cache PNGs and latency records from the earlier 20-prompt run"
+}

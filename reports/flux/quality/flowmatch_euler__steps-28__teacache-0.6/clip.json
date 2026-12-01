@@ -1,0 +1,10 @@
+{
+  "config_id": "flowmatch_euler__steps-28__teacache-0.6",
+  "metric": "clip_score_cosine",
+  "model": "openai/clip-vit-base-patch32",
+  "count": 20,
+  "mean": 0.3487454682588577,
+  "std": 0.025906112431270258,
+  "note": "Raw cosine similarity; no multiplication by 2.5 or 100",
+  "model_revision": "3d74acf"
+}
