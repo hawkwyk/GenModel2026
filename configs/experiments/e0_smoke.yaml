@@ -9,6 +9,6 @@ matrix:
   - {scheduler: ddim, steps: 50, cache: none}
   - {scheduler: dpm_solver_pp_2m, steps: 20, cache: none}
   - {scheduler: unipc, steps: 20, cache: none}
-  - {scheduler: ddim, steps: 20, cache: deepcache_moderate}
+  - {scheduler: ddim, steps: 50, cache: deepcache_moderate}
   - {scheduler: dpm_solver_pp_2m, steps: 20, cache: deepcache_moderate}
   - {scheduler: unipc, steps: 20, cache: deepcache_moderate}
