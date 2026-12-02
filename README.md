@@ -3,6 +3,8 @@
 实现 `assets/OUTLINE.md` 的主线 A：Stable Diffusion v1.5 上的 DDIM、DPM-Solver++ 2M、UniPC 与 DeepCache 组合评测。默认固定为 512×512、FP16、batch 1、CFG 7.5、空 negative prompt，DDIM 的 `eta=0`。
 
 ## 使用方法
+运行时可能需要开一下Clash，不然huggingface可能有网络问题。
+
 ```./config```文件夹包含了模型id、cache的参数配置、scheduler的参数配置、实验的组合配置，去对应文件夹可以修改；
 ```./outputs```文件夹包含了各组实验（如```e0_smoke```）。其中包含实验生成的图片（在```images```文件夹）、评估指标（在```quality```文件夹）、可视化（在```reports```文件夹）
 - **配置环境**：目前使用 Python 3.12，CUDA 13.0。对应的 Pytorch 下载链接如下：
