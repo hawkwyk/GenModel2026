@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ANNOTATIONS_URL = "http://images.cocodataset.org/annotations/annotations_trainval2017.zip"
+IMAGES_URL = "http://images.cocodataset.org/zips/val2017.zip"
 
 
 def parse_args():
@@ -35,6 +36,21 @@ def ensure_annotations(path: Path) -> None:
     archive.unlink(missing_ok=True)
 
 
+def ensure_images(image_dir: Path) -> None:
+    """Download and extract COCO 2017 val2017 images if not already present."""
+    if image_dir.exists() and len(list(image_dir.glob("*.jpg"))) >= 5000:
+        return
+    image_dir.parent.mkdir(parents=True, exist_ok=True)
+    archive = image_dir.parent / "val2017.zip"
+    if not archive.exists():
+        print(f"Downloading {IMAGES_URL}", flush=True)
+        urllib.request.urlretrieve(IMAGES_URL, archive)
+    print(f"Extracting {archive} -> {image_dir.parent}", flush=True)
+    with zipfile.ZipFile(archive) as bundle:
+        bundle.extractall(image_dir.parent)
+    archive.unlink(missing_ok=True)
+
+
 def write_jsonl(records, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as handle:
@@ -45,14 +61,15 @@ def write_jsonl(records, path: Path) -> None:
 def main():
     args = parse_args()
     annotation_path = ROOT / args.annotations
+    image_dir = ROOT / args.images
     ensure_annotations(annotation_path)
+    ensure_images(image_dir)
     with annotation_path.open("r", encoding="utf-8") as handle:
         coco = json.load(handle)
     images = {image["id"]: image for image in coco["images"]}
     selected = {}
     for annotation in sorted(coco["annotations"], key=lambda item: (item["image_id"], item["id"])):
         selected.setdefault(annotation["image_id"], annotation)
-    image_dir = ROOT / args.images
     records = []
     for image_id in sorted(selected):
         image = images[image_id]
