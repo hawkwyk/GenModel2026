@@ -90,7 +90,7 @@ python scripts/run_pipeline.py \
 
 ### E2：DeepCache 参数搜索
 
-矩阵包含一个 DPM-Solver++ 20 步无缓存参考，以及 `interval {2,3,5,10} × branch {0,1}` 的 8 个配置。开发集 200 prompt、固定 seed 0，共 1,800 张图：
+矩阵包含一个 DPM-Solver++ 20 步无缓存参考，以及 `interval {2,3,5} × branch {0,1}` 的 8 个配置。开发集 200 prompt、固定 seed 0，共 1,400 张图：
 
 ```bash
 python scripts/run_pipeline.py \
