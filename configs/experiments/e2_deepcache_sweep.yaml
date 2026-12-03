@@ -10,6 +10,7 @@ generation:
   repetitions: 1
   resume: true
 matrix:
+  - {cache: none}
   - {cache_interval: 2, cache_branch_id: 0}
   - {cache_interval: 2, cache_branch_id: 1}
   - {cache_interval: 3, cache_branch_id: 0}
