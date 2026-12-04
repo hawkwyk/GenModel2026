@@ -1,0 +1,9 @@
+{
+  "selected_damped_method": "damped04-r2-l025",
+  "selection_rule": "Minimum mean LPIPS on the 20 existing development prompts; lexical tie break",
+  "development_mean_lpips": 0.24331963583827018,
+  "reuse_mean_lpips": 0.2519873784855008,
+  "beats_reuse_on_development_mean": true,
+  "holdout_not_run": true,
+  "development_selection_is_not_an_unbiased_test": true
+}

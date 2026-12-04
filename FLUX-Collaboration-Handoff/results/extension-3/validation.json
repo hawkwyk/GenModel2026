@@ -1,0 +1,238 @@
+{
+  "color-01-p2-l0.0": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "86cf6c2b820f40ca0bf838d89301f800aa8c7aab067d46a40aab2230c80b0e2e",
+    "full_step_indices": [
+      0,
+      2,
+      5,
+      8,
+      11,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      27
+    ]
+  },
+  "color-01-p2-l1.0": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "8ed6f1c87164c62d2dcca8d78d0aac675d826f61d24cfabf7acde09aa0fc8314",
+    "full_step_indices": [
+      0,
+      2,
+      5,
+      8,
+      11,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      27
+    ]
+  },
+  "color-01-p1-l0.25": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "9d4ffcb7f48e2e75ed5d2148e3f17a32f42f7ed2f2800d7e079555268636b643",
+    "full_step_indices": [
+      0,
+      2,
+      5,
+      8,
+      11,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      27
+    ]
+  },
+  "color-01-p2-l0.25": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "1ac1ea52cf722776b7f09e2465771350cf1a144900ea2f0e421ee80e583e63d5",
+    "full_step_indices": [
+      0,
+      2,
+      5,
+      8,
+      11,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      27
+    ]
+  },
+  "rel-02-p2-l0.0": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "82f91897f0e14906827140fdf2c49834e455ca0e8956139e82730b8a70440ddd",
+    "full_step_indices": [
+      0,
+      2,
+      5,
+      8,
+      11,
+      14,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27
+    ]
+  },
+  "rel-02-p2-l1.0": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "0c3c8fc644892db7db50913b23fe807750efadbde9a6e0da242abe560acd1bd1",
+    "full_step_indices": [
+      0,
+      2,
+      5,
+      8,
+      11,
+      14,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27
+    ]
+  },
+  "rel-02-p1-l0.25": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "78996853a4d69351682c1e3e7699f579430ecb1fec9b4cac62777d33acc14024",
+    "full_step_indices": [
+      0,
+      2,
+      5,
+      8,
+      11,
+      14,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27
+    ]
+  },
+  "rel-02-p2-l0.25": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "096dc0b0064e6c1aa5b128b60b16f96fdacd30af34a3649e4ac96a657c969161",
+    "full_step_indices": [
+      0,
+      2,
+      5,
+      8,
+      11,
+      14,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27
+    ]
+  },
+  "detail-04-p2-l0.0": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "2290ad4c3f6de5bff6cd1a4965217b013f5fe7ef679cf28f30a3eab855beccf6",
+    "full_step_indices": [
+      0,
+      1,
+      3,
+      6,
+      9,
+      11,
+      14,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27
+    ]
+  },
+  "detail-04-p2-l1.0": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "5b380924befe6d8662b4c0948c0d2b9a00ac24b7b971d6db633b9f593e0bdc54",
+    "full_step_indices": [
+      0,
+      1,
+      3,
+      6,
+      9,
+      11,
+      14,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27
+    ]
+  },
+  "detail-04-p1-l0.25": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "6ed6faf938baad7b7a3b626837f311326ba3f7159475afc3d96d6ac808c9aa82",
+    "full_step_indices": [
+      0,
+      1,
+      3,
+      6,
+      9,
+      11,
+      14,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27
+    ]
+  },
+  "detail-04-p2-l0.25": {
+    "signature": "294fd70b3e292f6260f5a9dfbfcca0414c9ee6f577259f45091fbbd34e566904",
+    "pixel_equal": true,
+    "reference_sha256": "192d629e3662fac13adfb3b232be3c5a872bed8969be3692dedead66897c8025",
+    "full_step_indices": [
+      0,
+      1,
+      3,
+      6,
+      9,
+      11,
+      14,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "repo_id": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "weight_file": "pytorch_model.bin",
+  "weight_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+  "source": "huggingface_snapshot"
+}

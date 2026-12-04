@@ -1,0 +1,622 @@
+{
+  "version": 3,
+  "name": "Frozen prompt/seed holdout",
+  "source_commit": "be2f291a6b493ceaba7ad5a37e90b84c0e99eb76",
+  "steps": 28,
+  "size": 1024,
+  "guidance": 3.5,
+  "warmups": 2,
+  "samples": [
+    {
+      "id": "holdout-color-01-s2026",
+      "prompt_id": "holdout-color-01",
+      "category": "color",
+      "prompt": "A turquoise watering can beside a coral flowerpot on a pale stone patio, natural daylight photograph.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-color-01-s2027",
+      "prompt_id": "holdout-color-01",
+      "category": "color",
+      "prompt": "A turquoise watering can beside a coral flowerpot on a pale stone patio, natural daylight photograph.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-color-02-s2026",
+      "prompt_id": "holdout-color-02",
+      "category": "color",
+      "prompt": "A navy blue suitcase and a bright pink backpack standing against a beige hotel wall.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-color-02-s2027",
+      "prompt_id": "holdout-color-02",
+      "category": "color",
+      "prompt": "A navy blue suitcase and a bright pink backpack standing against a beige hotel wall.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-color-03-s2026",
+      "prompt_id": "holdout-color-03",
+      "category": "color",
+      "prompt": "A white horse wearing a green saddle blanket in front of a red wooden barn.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-color-03-s2027",
+      "prompt_id": "holdout-color-03",
+      "category": "color",
+      "prompt": "A white horse wearing a green saddle blanket in front of a red wooden barn.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-color-04-s2026",
+      "prompt_id": "holdout-color-04",
+      "category": "color",
+      "prompt": "A silver teapot pouring tea into a cobalt blue cup on a mustard yellow tablecloth.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-color-04-s2027",
+      "prompt_id": "holdout-color-04",
+      "category": "color",
+      "prompt": "A silver teapot pouring tea into a cobalt blue cup on a mustard yellow tablecloth.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-color-05-s2026",
+      "prompt_id": "holdout-color-05",
+      "category": "color",
+      "prompt": "A small orange robot holding a violet balloon against a mint green background, clean 3D illustration.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-color-05-s2027",
+      "prompt_id": "holdout-color-05",
+      "category": "color",
+      "prompt": "A small orange robot holding a violet balloon against a mint green background, clean 3D illustration.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-color-06-s2026",
+      "prompt_id": "holdout-color-06",
+      "category": "color",
+      "prompt": "A bowl of purple grapes beside a plate of yellow lemons on a blue picnic blanket.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-color-06-s2027",
+      "prompt_id": "holdout-color-06",
+      "category": "color",
+      "prompt": "A bowl of purple grapes beside a plate of yellow lemons on a blue picnic blanket.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-color-07-s2026",
+      "prompt_id": "holdout-color-07",
+      "category": "color",
+      "prompt": "A brown dog wearing a turquoise scarf sits on a cream sofa with burgundy cushions.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-color-07-s2027",
+      "prompt_id": "holdout-color-07",
+      "category": "color",
+      "prompt": "A brown dog wearing a turquoise scarf sits on a cream sofa with burgundy cushions.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-color-08-s2026",
+      "prompt_id": "holdout-color-08",
+      "category": "color",
+      "prompt": "A striped beach hut painted red and white, with a solid blue door and a yellow surfboard outside.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-color-08-s2027",
+      "prompt_id": "holdout-color-08",
+      "category": "color",
+      "prompt": "A striped beach hut painted red and white, with a solid blue door and a yellow surfboard outside.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-count-01-s2026",
+      "prompt_id": "holdout-count-01",
+      "category": "count",
+      "prompt": "Five white eggs in a single row on a black kitchen counter, overhead photograph.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-count-01-s2027",
+      "prompt_id": "holdout-count-01",
+      "category": "count",
+      "prompt": "Five white eggs in a single row on a black kitchen counter, overhead photograph.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-count-02-s2026",
+      "prompt_id": "holdout-count-02",
+      "category": "count",
+      "prompt": "Three paper boats float in a shallow puddle: one red boat and two blue boats.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-count-02-s2027",
+      "prompt_id": "holdout-count-02",
+      "category": "count",
+      "prompt": "Three paper boats float in a shallow puddle: one red boat and two blue boats.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-count-03-s2026",
+      "prompt_id": "holdout-count-03",
+      "category": "count",
+      "prompt": "Exactly two ceramic owls sit on a mantelpiece, with one round clock between them.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-count-03-s2027",
+      "prompt_id": "holdout-count-03",
+      "category": "count",
+      "prompt": "Exactly two ceramic owls sit on a mantelpiece, with one round clock between them.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-count-04-s2026",
+      "prompt_id": "holdout-count-04",
+      "category": "count",
+      "prompt": "Four empty transparent drinking glasses arranged as a square on a green tablecloth.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-count-04-s2027",
+      "prompt_id": "holdout-count-04",
+      "category": "count",
+      "prompt": "Four empty transparent drinking glasses arranged as a square on a green tablecloth.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-count-05-s2026",
+      "prompt_id": "holdout-count-05",
+      "category": "count",
+      "prompt": "One acoustic guitar resting beside two upright violins in a quiet music studio.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-count-05-s2027",
+      "prompt_id": "holdout-count-05",
+      "category": "count",
+      "prompt": "One acoustic guitar resting beside two upright violins in a quiet music studio.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-count-06-s2026",
+      "prompt_id": "holdout-count-06",
+      "category": "count",
+      "prompt": "Six colorful wooden blocks stacked into two towers of three blocks each, studio photograph.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-count-06-s2027",
+      "prompt_id": "holdout-count-06",
+      "category": "count",
+      "prompt": "Six colorful wooden blocks stacked into two towers of three blocks each, studio photograph.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-count-07-s2026",
+      "prompt_id": "holdout-count-07",
+      "category": "count",
+      "prompt": "Three small terracotta pots on a windowsill, each containing a single cactus.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-count-07-s2027",
+      "prompt_id": "holdout-count-07",
+      "category": "count",
+      "prompt": "Three small terracotta pots on a windowsill, each containing a single cactus.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-count-08-s2026",
+      "prompt_id": "holdout-count-08",
+      "category": "count",
+      "prompt": "Two people sit at a cafe table with three white coffee cups clearly visible.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-count-08-s2027",
+      "prompt_id": "holdout-count-08",
+      "category": "count",
+      "prompt": "Two people sit at a cafe table with three white coffee cups clearly visible.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-rel-01-s2026",
+      "prompt_id": "holdout-rel-01",
+      "category": "rel",
+      "prompt": "A brass key lies to the right of a closed red notebook, both on a white desk, overhead photograph.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-rel-01-s2027",
+      "prompt_id": "holdout-rel-01",
+      "category": "rel",
+      "prompt": "A brass key lies to the right of a closed red notebook, both on a white desk, overhead photograph.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-rel-02-s2026",
+      "prompt_id": "holdout-rel-02",
+      "category": "rel",
+      "prompt": "A toy train passes beneath a wooden bridge while a small teddy bear sits on top of the bridge.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-rel-02-s2027",
+      "prompt_id": "holdout-rel-02",
+      "category": "rel",
+      "prompt": "A toy train passes beneath a wooden bridge while a small teddy bear sits on top of the bridge.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-rel-03-s2026",
+      "prompt_id": "holdout-rel-03",
+      "category": "rel",
+      "prompt": "A transparent vase stands behind a shallow ceramic bowl, with a folded napkin to the bowl's left.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-rel-03-s2027",
+      "prompt_id": "holdout-rel-03",
+      "category": "rel",
+      "prompt": "A transparent vase stands behind a shallow ceramic bowl, with a folded napkin to the bowl's left.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-rel-04-s2026",
+      "prompt_id": "holdout-rel-04",
+      "category": "rel",
+      "prompt": "A small wooden chair faces a round mirror, with a tall floor lamp standing behind the chair.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-rel-04-s2027",
+      "prompt_id": "holdout-rel-04",
+      "category": "rel",
+      "prompt": "A small wooden chair faces a round mirror, with a tall floor lamp standing behind the chair.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-rel-05-s2026",
+      "prompt_id": "holdout-rel-05",
+      "category": "rel",
+      "prompt": "A spoon rests inside a white bowl, while a fork lies outside the bowl on its right.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-rel-05-s2027",
+      "prompt_id": "holdout-rel-05",
+      "category": "rel",
+      "prompt": "A spoon rests inside a white bowl, while a fork lies outside the bowl on its right.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-rel-06-s2026",
+      "prompt_id": "holdout-rel-06",
+      "category": "rel",
+      "prompt": "A yellow kayak in the foreground, a stone arch in the middle distance, and snowy mountains far behind.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-rel-06-s2027",
+      "prompt_id": "holdout-rel-06",
+      "category": "rel",
+      "prompt": "A yellow kayak in the foreground, a stone arch in the middle distance, and snowy mountains far behind.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-rel-07-s2026",
+      "prompt_id": "holdout-rel-07",
+      "category": "rel",
+      "prompt": "A green marble sits inside an open matchbox, with a red marble outside the matchbox beside it.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-rel-07-s2027",
+      "prompt_id": "holdout-rel-07",
+      "category": "rel",
+      "prompt": "A green marble sits inside an open matchbox, with a red marble outside the matchbox beside it.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-rel-08-s2026",
+      "prompt_id": "holdout-rel-08",
+      "category": "rel",
+      "prompt": "A blue book lies horizontally underneath a smaller orange book on a library table.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-rel-08-s2027",
+      "prompt_id": "holdout-rel-08",
+      "category": "rel",
+      "prompt": "A blue book lies horizontally underneath a smaller orange book on a library table.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-text-01-s2026",
+      "prompt_id": "holdout-text-01",
+      "category": "text",
+      "prompt": "A close photograph of a roadside diner with a large clean sign reading OPEN ALL NIGHT.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-text-01-s2027",
+      "prompt_id": "holdout-text-01",
+      "category": "text",
+      "prompt": "A close photograph of a roadside diner with a large clean sign reading OPEN ALL NIGHT.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-text-02-s2026",
+      "prompt_id": "holdout-text-02",
+      "category": "text",
+      "prompt": "A simple white ceramic mug printed with the words GOOD MORNING in dark green letters.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-text-02-s2027",
+      "prompt_id": "holdout-text-02",
+      "category": "text",
+      "prompt": "A simple white ceramic mug printed with the words GOOD MORNING in dark green letters.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-text-03-s2026",
+      "prompt_id": "holdout-text-03",
+      "category": "text",
+      "prompt": "A red theater ticket with the word ADMIT clearly printed above the number 2, photographed on a desk.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-text-03-s2027",
+      "prompt_id": "holdout-text-03",
+      "category": "text",
+      "prompt": "A red theater ticket with the word ADMIT clearly printed above the number 2, photographed on a desk.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-text-04-s2026",
+      "prompt_id": "holdout-text-04",
+      "category": "text",
+      "prompt": "A minimalist travel poster displaying the word MOUNTAIN above a stylized snow-covered peak.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-text-04-s2027",
+      "prompt_id": "holdout-text-04",
+      "category": "text",
+      "prompt": "A minimalist travel poster displaying the word MOUNTAIN above a stylized snow-covered peak.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-text-05-s2026",
+      "prompt_id": "holdout-text-05",
+      "category": "text",
+      "prompt": "A wooden shop sign reading THE LITTLE BOOKSHOP above a narrow entrance covered in ivy.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-text-05-s2027",
+      "prompt_id": "holdout-text-05",
+      "category": "text",
+      "prompt": "A wooden shop sign reading THE LITTLE BOOKSHOP above a narrow entrance covered in ivy.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-text-06-s2026",
+      "prompt_id": "holdout-text-06",
+      "category": "text",
+      "prompt": "A yellow safety helmet with the word BUILDER printed in bold black letters on the front.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-text-06-s2027",
+      "prompt_id": "holdout-text-06",
+      "category": "text",
+      "prompt": "A yellow safety helmet with the word BUILDER printed in bold black letters on the front.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-text-07-s2026",
+      "prompt_id": "holdout-text-07",
+      "category": "text",
+      "prompt": "A close-up of a chalkboard cafe menu with the large heading TODAY and a drawing of a croissant.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-text-07-s2027",
+      "prompt_id": "holdout-text-07",
+      "category": "text",
+      "prompt": "A close-up of a chalkboard cafe menu with the large heading TODAY and a drawing of a croissant.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-text-08-s2026",
+      "prompt_id": "holdout-text-08",
+      "category": "text",
+      "prompt": "A blue hardcover journal with the word NOTES embossed in silver on its cover, product photograph.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-text-08-s2027",
+      "prompt_id": "holdout-text-08",
+      "category": "text",
+      "prompt": "A blue hardcover journal with the word NOTES embossed in silver on its cover, product photograph.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-detail-01-s2026",
+      "prompt_id": "holdout-detail-01",
+      "category": "detail",
+      "prompt": "A macro photograph of a dragonfly resting on a reed, showing transparent wing veins and tiny droplets.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-detail-01-s2027",
+      "prompt_id": "holdout-detail-01",
+      "category": "detail",
+      "prompt": "A macro photograph of a dragonfly resting on a reed, showing transparent wing veins and tiny droplets.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-detail-02-s2026",
+      "prompt_id": "holdout-detail-02",
+      "category": "detail",
+      "prompt": "An antique pocket watch with an open case revealing fine brass gears and engraved metalwork.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-detail-02-s2027",
+      "prompt_id": "holdout-detail-02",
+      "category": "detail",
+      "prompt": "An antique pocket watch with an open case revealing fine brass gears and engraved metalwork.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-detail-03-s2026",
+      "prompt_id": "holdout-detail-03",
+      "category": "detail",
+      "prompt": "A close photograph of knitted wool mittens with a detailed snowflake pattern and visible fibers.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-detail-03-s2027",
+      "prompt_id": "holdout-detail-03",
+      "category": "detail",
+      "prompt": "A close photograph of knitted wool mittens with a detailed snowflake pattern and visible fibers.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-detail-04-s2026",
+      "prompt_id": "holdout-detail-04",
+      "category": "detail",
+      "prompt": "A stone courtyard after rain, with detailed moss between cobblestones and reflections in shallow puddles.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-detail-04-s2027",
+      "prompt_id": "holdout-detail-04",
+      "category": "detail",
+      "prompt": "A stone courtyard after rain, with detailed moss between cobblestones and reflections in shallow puddles.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-detail-05-s2026",
+      "prompt_id": "holdout-detail-05",
+      "category": "detail",
+      "prompt": "A cut crystal perfume bottle on velvet, intricate facets catching soft window light.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-detail-05-s2027",
+      "prompt_id": "holdout-detail-05",
+      "category": "detail",
+      "prompt": "A cut crystal perfume bottle on velvet, intricate facets catching soft window light.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-detail-06-s2026",
+      "prompt_id": "holdout-detail-06",
+      "category": "detail",
+      "prompt": "A close-up photograph of a sliced kiwi beside a whole kiwi, showing tiny seeds and fuzzy brown skin.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-detail-06-s2027",
+      "prompt_id": "holdout-detail-06",
+      "category": "detail",
+      "prompt": "A close-up photograph of a sliced kiwi beside a whole kiwi, showing tiny seeds and fuzzy brown skin.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-detail-07-s2026",
+      "prompt_id": "holdout-detail-07",
+      "category": "detail",
+      "prompt": "A miniature model of a coastal village, with individual roof tiles, tiny windows, and narrow winding alleys.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-detail-07-s2027",
+      "prompt_id": "holdout-detail-07",
+      "category": "detail",
+      "prompt": "A miniature model of a coastal village, with individual roof tiles, tiny windows, and narrow winding alleys.",
+      "seed": 2027
+    },
+    {
+      "id": "holdout-detail-08-s2026",
+      "prompt_id": "holdout-detail-08",
+      "category": "detail",
+      "prompt": "A ceramic plate decorated with intricate blue botanical patterns, photographed beside a linen napkin.",
+      "seed": 2026
+    },
+    {
+      "id": "holdout-detail-08-s2027",
+      "prompt_id": "holdout-detail-08",
+      "category": "detail",
+      "prompt": "A ceramic plate decorated with intricate blue botanical patterns, photographed beside a linen napkin.",
+      "seed": 2027
+    }
+  ],
+  "fresh_config_ids": [
+    "baseline28",
+    "eulerK",
+    "tea04-r0",
+    "tea04-r2",
+    "damped04-r1-l025",
+    "damped04-r2-l025"
+  ],
+  "reused_config_ids": [],
+  "timesteps": [
+    1000,
+    988.4086303710938,
+    976.2224731445312,
+    963.3944091796875,
+    949.87255859375,
+    935.5989379882812,
+    920.5089721679688,
+    904.53076171875,
+    887.5834350585938,
+    869.575927734375,
+    850.4057006835938,
+    829.9564208984375,
+    808.0955200195312,
+    784.671630859375,
+    759.5109252929688,
+    732.412841796875,
+    703.1447143554688,
+    671.434814453125,
+    636.9644775390625,
+    599.356689453125,
+    558.162841796875,
+    512.8441162109375,
+    462.7484130859375,
+    407.07843017578125,
+    344.84893798828125,
+    274.8279724121094,
+    195.45458984375,
+    104.72090148925781
+  ],
+  "primary": {
+    "candidate": "damped04-r2-l025",
+    "reference": "tea04-r0",
+    "metric": "lpips",
+    "direction": "negative difference is better"
+  },
+  "secondary": "damped second order minus damped first order, both lambda0.25",
+  "bootstrap_unit": "prompt cluster retaining both seeds",
+  "bootstrap_repetitions": 100000,
+  "bootstrap_seed": 20261203,
+  "development_archive_sha256": "b2d7557405bec884fedd4d9930dc1b30ea0638ba0a69995af4238606eecc1860",
+  "tuning_on_this_holdout": false
+}

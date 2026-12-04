@@ -1,0 +1,162 @@
+{
+  "summary": [
+    {
+      "method": "baseline28",
+      "count": 80,
+      "mean_lpips": 0.0,
+      "mean_clip_score": 0.3448051705956459,
+      "mean_ssim": 1.0,
+      "median_seconds": 17.577166756615043,
+      "median_paired_speedup": 1.0,
+      "mean_full_steps": 28,
+      "max_peak_allocated_gib": 33.82855701446533
+    },
+    {
+      "method": "eulerK",
+      "count": 80,
+      "mean_lpips": 0.3449281631037593,
+      "mean_clip_score": 0.34322885051369667,
+      "mean_ssim": 0.7241455784985682,
+      "median_seconds": 8.29377331212163,
+      "median_paired_speedup": 2.1197714072272404,
+      "mean_full_steps": 13.2625,
+      "max_peak_allocated_gib": 33.82855701446533
+    },
+    {
+      "method": "tea04-r0",
+      "count": 80,
+      "mean_lpips": 0.21238475430291145,
+      "mean_clip_score": 0.34678838811814783,
+      "mean_ssim": 0.804981919824068,
+      "median_seconds": 8.303378043696284,
+      "median_paired_speedup": 2.1169673694491378,
+      "mean_full_steps": 13.2625,
+      "max_peak_allocated_gib": 33.87543201446533
+    },
+    {
+      "method": "tea04-r2",
+      "count": 80,
+      "mean_lpips": 0.2763691051863134,
+      "mean_clip_score": 0.3435921140015125,
+      "mean_ssim": 0.7500713980545931,
+      "median_seconds": 8.303541226312518,
+      "median_paired_speedup": 2.11732281358505,
+      "mean_full_steps": 13.2625,
+      "max_peak_allocated_gib": 33.92230701446533
+    },
+    {
+      "method": "damped04-r1-l025",
+      "count": 80,
+      "mean_lpips": 0.21097143162041904,
+      "mean_clip_score": 0.3455999240279198,
+      "mean_ssim": 0.8032513722584831,
+      "median_seconds": 8.302509238012135,
+      "median_paired_speedup": 2.1173302260275833,
+      "mean_full_steps": 13.2625,
+      "max_peak_allocated_gib": 33.89886951446533
+    },
+    {
+      "method": "damped04-r2-l025",
+      "count": 80,
+      "mean_lpips": 0.20562291594687848,
+      "mean_clip_score": 0.3458610039204359,
+      "mean_ssim": 0.8099937548994149,
+      "median_seconds": 8.30450753774494,
+      "median_paired_speedup": 2.1169203097548093,
+      "mean_full_steps": 13.2625,
+      "max_peak_allocated_gib": 33.92230701446533
+    }
+  ],
+  "comparisons": [
+    {
+      "candidate": "damped04-r2-l025",
+      "reference": "tea04-r0",
+      "mean_delta_lpips": -0.006761838356032968,
+      "ci95_prompt_cluster_low": -0.01291835672338493,
+      "ci95_prompt_cluster_high": -0.0006262797059025633,
+      "improved_images": 51,
+      "worsened_images": 29,
+      "improved_prompt_means": 26,
+      "images": 80,
+      "prompt_clusters": 40,
+      "primary": true
+    },
+    {
+      "candidate": "damped04-r2-l025",
+      "reference": "damped04-r1-l025",
+      "mean_delta_lpips": -0.005348515673540532,
+      "ci95_prompt_cluster_low": -0.009846475408994592,
+      "ci95_prompt_cluster_high": -0.0008069566171616349,
+      "improved_images": 50,
+      "worsened_images": 30,
+      "improved_prompt_means": 26,
+      "images": 80,
+      "prompt_clusters": 40,
+      "primary": false
+    },
+    {
+      "candidate": "tea04-r2",
+      "reference": "tea04-r0",
+      "mean_delta_lpips": 0.06398435088340193,
+      "ci95_prompt_cluster_low": 0.04592123626673129,
+      "ci95_prompt_cluster_high": 0.08363870692963246,
+      "improved_images": 10,
+      "worsened_images": 70,
+      "improved_prompt_means": 4,
+      "images": 80,
+      "prompt_clusters": 40,
+      "primary": false
+    },
+    {
+      "candidate": "damped04-r2-l025",
+      "reference": "tea04-r2",
+      "mean_delta_lpips": -0.0707461892394349,
+      "ci95_prompt_cluster_low": -0.08792819569818676,
+      "ci95_prompt_cluster_high": -0.05502289766271134,
+      "improved_images": 75,
+      "worsened_images": 5,
+      "improved_prompt_means": 38,
+      "images": 80,
+      "prompt_clusters": 40,
+      "primary": false
+    },
+    {
+      "candidate": "tea04-r0",
+      "reference": "eulerK",
+      "mean_delta_lpips": -0.13254340880084783,
+      "ci95_prompt_cluster_low": -0.15961475329648236,
+      "ci95_prompt_cluster_high": -0.10621281193278265,
+      "improved_images": 74,
+      "worsened_images": 6,
+      "improved_prompt_means": 37,
+      "images": 80,
+      "prompt_clusters": 40,
+      "primary": false
+    }
+  ],
+  "primary_comparison": {
+    "candidate": "damped04-r2-l025",
+    "reference": "tea04-r0",
+    "mean_delta_lpips": -0.006761838356032968,
+    "ci95_prompt_cluster_low": -0.01291835672338493,
+    "ci95_prompt_cluster_high": -0.0006262797059025633,
+    "improved_images": 51,
+    "worsened_images": 29,
+    "improved_prompt_means": 26,
+    "images": 80,
+    "prompt_clusters": 40,
+    "primary": true
+  },
+  "notes": [
+    "Forty new hand-authored prompts in five categories, two fixed seeds each; no held-out tuning.",
+    "Primary contrast was frozen: second order lambda0.25 minus direct reuse LPIPS; negative is better.",
+    "Confidence intervals use 100000 percentile bootstrap resamples of forty prompt clusters, retaining both seeds.",
+    "Other contrasts and CLIP/SSIM are secondary descriptive outcomes, without multiplicity-adjusted claims.",
+    "LPIPS measures fidelity to 28-step no-cache output, not aesthetic or semantic correctness.",
+    "80 dynamic TeaCache calibration runs define each matched budget/mask; their costs are separately recorded and excluded from formal speed.",
+    "Fixed order0 images must match all eighty dynamic calibration images by RGB pixel hash.",
+    "All six formal configurations are timed freshly with two warmups and rotated ordering. No millisecond speed claims.",
+    "Matched-K Euler is a controlled comparator using known calibration budgets, not a standalone adaptive sampling algorithm.",
+    "This is an independent prompt/seed check within the chosen task families, not an external benchmark or cross-model test."
+  ]
+}

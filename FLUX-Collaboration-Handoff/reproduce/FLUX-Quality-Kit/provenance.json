@@ -1,0 +1,18 @@
+{
+  "upstream": "hawkwyk/GenModel2026",
+  "commit": "be2f291a6b493ceaba7ad5a37e90b84c0e99eb76",
+  "files_sha256": {
+    "prepare_clip.py": "7ac9ee4531155d60b00103386f7dc8fbdde782940c4e947ae0404ef59082582d",
+    "README.md": "1c1ffee46b0f25f3dafc04b4d296c787732837c9160906f14df6828776d8ec02",
+    "requirements-eval.txt": "047a6f209ac6702736e23b0e03484c261e4ee0e84fa52169d3dd2fc5b1f61500",
+    "run-quality.sh": "ea98492beb080a845481f13b76c77d091657a392ec35d02d7f7f2723776b336a",
+    "summarize.py": "42b513260ba3435be9ba6e2f5da4fdd2e12c36abaf1c1a461e0682d3d58dfe62",
+    "reference/baseline-clip-scores.jsonl": "5b9edfb63e2211f8160039ef831863ca9a3eac3bc14d77440fe90e4599d0b19e",
+    "reference/teacache04-lpips-scores.jsonl": "f3cae80bedae423ae807baa6cebab82727465cd262ccc341acbcdf007f3356d2",
+    "scripts/evaluate_clip.py": "cd7234ac66c2dd29e9689ef3c11fc0141f7053cc2c47056004ed9fb6bc039dd5",
+    "scripts/evaluate_lpips.py": "6274918c84ca1117ef716218fbb694deeaf79c9c2ab4d82a7f5c4006dcb20c53",
+    "src/evaluation_common.py": "deabed8723d94a0905ad9b858004d6b041668e0288d1b640a2c3bc2f11ad02ff",
+    "src/instrumentation.py": "0db38561e76a7ecae00e4a0204ec7269209c5fa040ab185882a2d7ac4c9bc83e",
+    "src/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  }
+}

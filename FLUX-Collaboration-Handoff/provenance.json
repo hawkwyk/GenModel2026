@@ -1,0 +1,51 @@
+{
+  "base_repository": "hawkwyk/GenModel2026",
+  "base_branch": "feat/flux-teacache-sync",
+  "base_commit": "be2f291a6b493ceaba7ad5a37e90b84c0e99eb76",
+  "contribution_note": "Upstream already supplied residual replay implementation and three-prompt results; this delivery extends formal experiments, damping, diagnostics and held-out validation.",
+  "intended_repository_path": "FLUX-Collaboration-Handoff",
+  "new_formal_renders": 820,
+  "original_prompt_count": 20,
+  "heldout_prompt_count": 40,
+  "heldout_seeds": [
+    2026,
+    2027
+  ],
+  "archives": [
+    {
+      "filename": "FLUX-Replay-60-Handoff.tar.gz",
+      "relative_local_location": "FLUX-Replay-60-Handoff.tar.gz",
+      "bytes": 59335568,
+      "sha256": "cae987386dd249d413d0962bce3a1977f7931fe6a57c58261996d698d4ff48fd",
+      "included_in_git": false
+    },
+    {
+      "filename": "FLUX-Replay-60-scored-results.tar.gz",
+      "relative_local_location": "flux-results/FLUX-Replay-60-scored-results.tar.gz",
+      "bytes": 196052923,
+      "sha256": "e5b675a4fb6abe573c91e04720051a8fb916e9ce615a205e09fb4cebfb7955e0",
+      "included_in_git": false
+    },
+    {
+      "filename": "FLUX-Extension-1-results.tar.gz",
+      "relative_local_location": "flux-results/FLUX-Extension-1-results.tar.gz",
+      "bytes": 273418335,
+      "sha256": "b14ce447a02e89039b358f0439766c04d5d51843ac3c52aeaaaea7dcbe0c79fc",
+      "included_in_git": false
+    },
+    {
+      "filename": "FLUX-Extension-2-results.tar.gz",
+      "relative_local_location": "flux-results/FLUX-Extension-2-results.tar.gz",
+      "bytes": 212110768,
+      "sha256": "b2d7557405bec884fedd4d9930dc1b30ea0638ba0a69995af4238606eecc1860",
+      "included_in_git": false
+    },
+    {
+      "filename": "FLUX-Extension-3-results.tar.gz",
+      "relative_local_location": "flux-results/FLUX-Extension-3-results.tar.gz",
+      "bytes": 555847165,
+      "sha256": "931d696cb7f36b9f4581c2a1a3f3369bd8994841b310ad613686ea3dc3aeb7d9",
+      "included_in_git": false
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "summaries": [
+    {
+      "method": "baseline_historical",
+      "config_id": "flowmatch_euler__steps-28__none",
+      "count": 20,
+      "median_seconds": 17.591789865633473,
+      "mean_full_steps": 28,
+      "mean_clip_cosine": 0.34953416883945465,
+      "mean_lpips": 0.0,
+      "max_vram_gib": 33.82855701446533,
+      "timing_origin": "teammate_historical"
+    },
+    {
+      "method": "0_order",
+      "config_id": "flowmatch_euler__steps-28__teacache-replay-0",
+      "count": 20,
+      "median_seconds": 8.305573869962245,
+      "mean_full_steps": 13.15,
+      "mean_clip_cosine": 0.3506243124604225,
+      "mean_lpips": 0.2519873784855008,
+      "max_vram_gib": 33.85150623321533,
+      "timing_origin": "current_formal_run"
+    },
+    {
+      "method": "1_order",
+      "config_id": "flowmatch_euler__steps-28__teacache-replay-1",
+      "count": 20,
+      "median_seconds": 8.302051896695048,
+      "mean_full_steps": 13.15,
+      "mean_clip_cosine": 0.35262241512537,
+      "mean_lpips": 0.27608389146625995,
+      "max_vram_gib": 33.87494373321533,
+      "timing_origin": "current_formal_run"
+    },
+    {
+      "method": "2_order",
+      "config_id": "flowmatch_euler__steps-28__teacache-replay-2",
+      "count": 20,
+      "median_seconds": 8.298296604305506,
+      "mean_full_steps": 13.15,
+      "mean_clip_cosine": 0.3511614739894867,
+      "mean_lpips": 0.31613645404577256,
+      "max_vram_gib": 33.89838123321533,
+      "timing_origin": "current_formal_run"
+    }
+  ],
+  "comparisons": {
+    "1_vs_0": {
+      "mean_lpips_reduction": -0.024096512980759145,
+      "improved": 6,
+      "worsened": 14,
+      "unchanged": 0,
+      "count": 20
+    },
+    "2_vs_0": {
+      "mean_lpips_reduction": -0.06414907556027175,
+      "improved": 3,
+      "worsened": 17,
+      "unchanged": 0,
+      "count": 20
+    },
+    "2_vs_1": {
+      "mean_lpips_reduction": -0.0400525625795126,
+      "improved": 6,
+      "worsened": 14,
+      "unchanged": 0,
+      "count": 20
+    }
+  },
+  "historical_metric_check": {
+    "baseline_clip_max_abs_difference": 3.88026237487793e-05,
+    "order0_lpips_max_abs_difference": 8.26418399810791e-05,
+    "note": "Compare identical images to the teammate's recorded metrics; inspect differences above 0.001."
+  },
+  "cases": {
+    "largest_delta_2_vs_0": {
+      "prompt_id": "count-02",
+      "seed": 42,
+      "category": "count",
+      "prompt": "Two black boots next to one yellow raincoat on the floor of an entryway.",
+      "baseline_clip": 0.375093936920166,
+      "lpips_order0": 0.2694433033466339,
+      "clip_order0": 0.3632166087627411,
+      "seconds_order0": 8.30670746602118,
+      "lpips_order1": 0.3074530065059662,
+      "clip_order1": 0.356806218624115,
+      "seconds_order1": 8.29727225471288,
+      "lpips_order2": 0.22720374166965485,
+      "clip_order2": 0.3645971715450287,
+      "seconds_order2": 8.305966416373849,
+      "full_steps": 13,
+      "lpips_improvement_1_vs_0": -0.038009703159332275,
+      "lpips_improvement_2_vs_0": 0.042239561676979065,
+      "lpips_improvement_2_vs_1": 0.08024926483631134
+    },
+    "smallest_delta_2_vs_0": {
+      "prompt_id": "count-03",
+      "seed": 42,
+      "category": "count",
+      "prompt": "Four candles in a straight line on a dining table, with only the second candle lit.",
+      "baseline_clip": 0.34686875343322754,
+      "lpips_order0": 0.19669607281684875,
+      "clip_order0": 0.3338519334793091,
+      "seconds_order0": 8.924962063319981,
+      "lpips_order1": 0.21123911440372467,
+      "clip_order1": 0.3244820833206177,
+      "seconds_order1": 8.919503442943096,
+      "lpips_order2": 0.4339725971221924,
+      "clip_order2": 0.3348734974861145,
+      "seconds_order2": 8.913773057982326,
+      "full_steps": 14,
+      "lpips_improvement_1_vs_0": -0.014543041586875916,
+      "lpips_improvement_2_vs_0": -0.23727652430534363,
+      "lpips_improvement_2_vs_1": -0.2227334827184677
+    }
+  },
+  "notes": [
+    "Positive LPIPS reduction means closer to the no-cache reference.",
+    "Baseline timing is historical; comparisons among orders 0/1/2 use this run.",
+    "CLIP is raw cosine; LPIPS uses AlexNet and original 1024x1024 images.",
+    "Twenty development prompts, one seed; this is not a population-level quality claim."
+  ]
+}

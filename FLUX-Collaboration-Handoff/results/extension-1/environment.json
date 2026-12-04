@@ -1,0 +1,28 @@
+{
+  "signature": "403f0ae365c01356159863d8e779e13eb6d59150c7bd809328d6d036b35e7a70:ae231c630638f451ad23b33a9cd6851d3b3b3edbf149cfd27b5e9810855d18ac",
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "executable": "/root/flux-experiment/FLUX-Replay-60/.venv/bin/python",
+  "gpu": "NVIDIA RTX 6000D",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "packages": {
+    "diffusers": "0.32.2",
+    "transformers": "4.49.0",
+    "accelerate": "1.4.0",
+    "torchvision": "0.23.0",
+    "lpips": "0.1.4",
+    "scikit-image": "0.25.2",
+    "numpy": "2.2.6"
+  },
+  "model": "/.autodl-model/data/black-forest-labs/FLUX.1-dev",
+  "model_configs_sha256": {
+    "model_index.json": "24946df21ff25e210486b5f6b14208983a90c9c73f8d48cfa724c0e4e03f7201",
+    "scheduler/scheduler_config.json": "63b6d2fa93579e383a308009bfd5ae12e61f8950017dd749302f8d54bb3520b6",
+    "transformer/config.json": "4f601e115ed85ab891646f03d17dca39d61278eca4b618e8c642cad71495fee8",
+    "text_encoder/config.json": "d79d5c8c6ce85112a923d621a5412886ddbbb0636210fc0f72f450582e675542",
+    "text_encoder_2/config.json": "9001e5a8ae0571a362f806b87b6105dd1a15c33dca237b606d2561164109beeb",
+    "vae/config.json": "ad6f0acb584ceb3d136d1e32b684dec65db24bffe9223df2bac0b45539d4e6b5"
+  },
+  "clip_weight_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+  "alexnet_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02"
+}

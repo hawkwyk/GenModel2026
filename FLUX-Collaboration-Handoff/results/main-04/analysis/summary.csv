@@ -1,0 +1,5 @@
+﻿method,config_id,count,median_seconds,mean_full_steps,mean_clip_cosine,mean_lpips,max_vram_gib,timing_origin
+baseline_historical,flowmatch_euler__steps-28__none,20,17.591789865633473,28,0.34953416883945465,0.0,33.82855701446533,teammate_historical
+0_order,flowmatch_euler__steps-28__teacache-replay-0,20,8.305573869962245,13.15,0.3506243124604225,0.2519873784855008,33.85150623321533,current_formal_run
+1_order,flowmatch_euler__steps-28__teacache-replay-1,20,8.302051896695048,13.15,0.35262241512537,0.27608389146625995,33.87494373321533,current_formal_run
+2_order,flowmatch_euler__steps-28__teacache-replay-2,20,8.298296604305506,13.15,0.3511614739894867,0.31613645404577256,33.89838123321533,current_formal_run

@@ -1,0 +1,125 @@
+{
+  "model": "models/flux-dev",
+  "model_path": "/.autodl-model/data/black-forest-labs/FLUX.1-dev",
+  "runner_sha256": "01fba92353886795b4278e3514e8fd6eabc40f37a6946fb3bd867a90d62a53ee",
+  "tea_source_sha256": "ddf6a8d2a3e1fb7bfbe07772998a7b1bef6bc6462724cc5375764cd61d37d1e9",
+  "gpu": "NVIDIA RTX 6000D",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "diffusers": "0.32.2",
+  "dtype": "bfloat16",
+  "steps": 28,
+  "size": 1024,
+  "guidance": 3.5,
+  "warmups": 3,
+  "modes": {
+    "baseline": null,
+    "teacache-replay-0": 0.4,
+    "teacache-replay-1": 0.4,
+    "teacache-replay-2": 0.4
+  },
+  "samples": [
+    {
+      "id": "color-01",
+      "prompt": "A red bicycle beside a blue door on a white stucco wall, a street photograph.",
+      "seed": 42
+    },
+    {
+      "id": "color-02",
+      "prompt": "A green ceramic mug and an orange glass bottle standing on a gray kitchen counter.",
+      "seed": 42
+    },
+    {
+      "id": "color-03",
+      "prompt": "A yellow umbrella leaning against a purple park bench after rain.",
+      "seed": 42
+    },
+    {
+      "id": "color-04",
+      "prompt": "A black cat wearing a red collar sits beside a white cat wearing a blue collar.",
+      "seed": 42
+    },
+    {
+      "id": "count-01",
+      "prompt": "Three green apples arranged in a row on a clean wooden table, with empty space around them.",
+      "seed": 42
+    },
+    {
+      "id": "count-02",
+      "prompt": "Two black boots next to one yellow raincoat on the floor of an entryway.",
+      "seed": 42
+    },
+    {
+      "id": "count-03",
+      "prompt": "Four candles in a straight line on a dining table, with only the second candle lit.",
+      "seed": 42
+    },
+    {
+      "id": "count-04",
+      "prompt": "Exactly two swans floating on a quiet lake, seen from a low angle.",
+      "seed": 42
+    },
+    {
+      "id": "rel-01",
+      "prompt": "A small cactus to the left of a blue alarm clock on a white shelf, seen straight on.",
+      "seed": 42
+    },
+    {
+      "id": "rel-02",
+      "prompt": "A tennis ball underneath an upturned glass bowl on a kitchen table.",
+      "seed": 42
+    },
+    {
+      "id": "rel-03",
+      "prompt": "On a desk, a yellow pencil lies diagonally across an open book, with a purple eraser above the book.",
+      "seed": 42
+    },
+    {
+      "id": "rel-04",
+      "prompt": "A red sailboat in the foreground and a white lighthouse in the background on the right.",
+      "seed": 42
+    },
+    {
+      "id": "text-01",
+      "prompt": "A photograph of a neighborhood bakery with a clear window sign reading FRESH BREAD.",
+      "seed": 42
+    },
+    {
+      "id": "text-02",
+      "prompt": "A minimalist poster with the word OCEAN in large black letters above a blue wave.",
+      "seed": 42
+    },
+    {
+      "id": "text-03",
+      "prompt": "A paper coffee cup on a sidewalk table with the word MORNING printed on its side.",
+      "seed": 42
+    },
+    {
+      "id": "text-04",
+      "prompt": "A dark green railway sign that reads PLATFORM 2 in white letters, photographed straight on.",
+      "seed": 42
+    },
+    {
+      "id": "detail-01",
+      "prompt": "A macro photograph of a honeybee on a lavender flower, with visible wing veins and pollen grains.",
+      "seed": 42
+    },
+    {
+      "id": "detail-02",
+      "prompt": "An old mechanical wristwatch on dark felt, seen close up with its tiny gears and fine metal scratches visible.",
+      "seed": 42
+    },
+    {
+      "id": "detail-03",
+      "prompt": "A knitted wool hat with alternating teal and cream stitches, photographed beside a frosted window.",
+      "seed": 42
+    },
+    {
+      "id": "detail-04",
+      "prompt": "A rain-soaked cobblestone alley at dusk with warm lantern reflections and intricate stone textures.",
+      "seed": 42
+    }
+  ],
+  "replay_source": "teacache-0.4",
+  "replay_warmups": 2
+}

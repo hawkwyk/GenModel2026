@@ -1,0 +1,20 @@
+{
+  "phase": "SCORED",
+  "completed": 240,
+  "total": 240,
+  "completed_by_method": {
+    "tea04-r1": 20,
+    "tea04-r2": 20,
+    "baseline28": 20,
+    "tea04-r0": 20,
+    "tea08-r0": 20,
+    "euler04": 20,
+    "euler08": 20,
+    "tea08-r1": 20,
+    "tea08-r2": 20,
+    "uniform04-r0": 20,
+    "uniform04-r1": 20,
+    "uniform04-r2": 20
+  },
+  "updated_at": "2026-12-03T05:30:15.978287+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "phase": "SCORED",
+  "completed": 160,
+  "total": 160,
+  "completed_by_method": {
+    "baseline28": 20,
+    "damped04-r1-l025": 20,
+    "damped04-r1-l050": 20,
+    "damped04-r2-l025": 20,
+    "damped04-r2-l050": 20,
+    "tea04-r0": 20,
+    "tea04-r1": 20,
+    "tea04-r2": 20
+  },
+  "updated_at": "2026-12-03T06:34:47.367841+00:00"
+}

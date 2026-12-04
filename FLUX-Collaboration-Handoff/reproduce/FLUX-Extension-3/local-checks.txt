@@ -1,0 +1,11 @@
+test_dynamic_trace_validation_rejects_bad_mask (__main__.HoldoutTests.test_dynamic_trace_validation_rejects_bad_mask) ... ok
+test_equal_budget_and_selected_strength (__main__.HoldoutTests.test_equal_budget_and_selected_strength) ... ok
+test_export_and_seed_aware_cluster_statistics (__main__.HoldoutTests.test_export_and_seed_aware_cluster_statistics) ... ok
+test_frozen_new_prompt_seed_matrix (__main__.HoldoutTests.test_frozen_new_prompt_seed_matrix) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 5.611s
+
+OK
+LOCAL_BASH_UNAVAILABLE run.sh: Windows sandbox denied MSYS startup; require bash -n on server before launch.
+LOCAL_BASH_UNAVAILABLE start.sh: Windows sandbox denied MSYS startup; require bash -n on server before launch.

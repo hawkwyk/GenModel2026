@@ -1,0 +1,10 @@
+test_bad_trace_is_rejected (__main__.IntegrityTests.test_bad_trace_is_rejected) ... ok
+test_evaluation_export_and_paired_summary (__main__.IntegrityTests.test_evaluation_export_and_paired_summary) ... ok
+test_registered_equal_budgets_and_time_coordinates (__main__.IntegrityTests.test_registered_equal_budgets_and_time_coordinates) ... ok
+test_resume_detects_image_corruption_and_wrong_signature (__main__.IntegrityTests.test_resume_detects_image_corruption_and_wrong_signature) ... ok
+test_uniform_all_budgets (__main__.IntegrityTests.test_uniform_all_budgets) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.168s
+
+OK

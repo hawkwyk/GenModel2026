@@ -1,0 +1,11 @@
+test_observation_preserves_output_and_never_updates_shadow_history (__main__.DiagnosticTests.test_observation_preserves_output_and_never_updates_shadow_history) ... ok
+test_endpoints_are_exact_even_for_bf16 (__main__.PredictorTests.test_endpoints_are_exact_even_for_bf16) ... ok
+test_history_fallback_and_invalid_strength (__main__.PredictorTests.test_history_fallback_and_invalid_strength) ... ok
+test_matrix_budgets (__main__.PredictorTests.test_matrix_budgets) ... ok
+test_nonuniform_quadratic_and_entire_correction (__main__.PredictorTests.test_nonuniform_quadratic_and_entire_correction) ... ok
+test_paired_summary_and_development_selection (__main__.SummaryTests.test_paired_summary_and_development_selection) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.186s
+
+OK
